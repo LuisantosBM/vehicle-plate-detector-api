@@ -1,0 +1,7 @@
+fast-alpr[onnx]
+fastapi
+numpy
+opencv_python
+pydantic
+python-dotenv
+uvicorn
